@@ -1,0 +1,15 @@
+{
+  "version": 4,
+  "rules": [
+    {
+      "domain": [
+        "analytics-sg.tiktok.com",
+        "analytics.tiktok.com"
+      ],
+      "domain_suffix": [
+        ".analytics-sg.tiktok.com",
+        ".analytics.tiktok.com"
+      ]
+    }
+  ]
+}
